@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-news-bot"
+version = "0.1.0"
+description = "Local text-only OpenClaw news collector scaffold"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Ali" }
+]
+dependencies = []
+
+[project.scripts]
+openclaw-news = "openclaw_news.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

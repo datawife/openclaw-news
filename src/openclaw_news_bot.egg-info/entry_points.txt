@@ -1,0 +1,2 @@
+[console_scripts]
+openclaw-news = openclaw_news.app:main
